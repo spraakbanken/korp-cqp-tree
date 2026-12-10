@@ -1,0 +1,34 @@
+[project]
+name = 'korp-cqp-tree'
+version = '0'
+description = 'A tree query translation plugin for Korp, based on CQP/Tree.'
+keywords = ['corpus search', 'query translation', 'corpus workbench', 'korp']
+classifiers = [
+    'Development Status :: 5 - Production/Stable',
+    'Intended Audience :: Developers',
+    'Intended Audience :: Science/Research',
+    'Topic :: Scientific/Engineering :: Interface Engine/Protocol Translator',
+    'Topic :: Text Processing :: Linguistic',
+    'Typing :: Typed'
+]
+
+license = 'MPL-2.0'
+readme = { file = 'README.md', content-type = 'text/markdown' }
+authors = [
+    { name = 'Arianna Masciolini' }
+]
+maintainers = [
+  {name = 'Arianna Masciolini', email = "arianna.masciolini@gu.se"}
+]
+
+requires-python = '>=3.12,<4'
+
+# version numbers will have to change
+dependencies = [
+    'cqp-tree==1.0.1', 
+    'korp==9.0.0.dev0'
+]
+
+[project.urls]
+Homepage = 'https://github.com/spraakbanken/korp-cqp-tree'
+Issues = 'https://github.com/spraakbanken/korp-cqp-tree/issues'
