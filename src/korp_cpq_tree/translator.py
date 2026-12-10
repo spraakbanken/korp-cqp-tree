@@ -31,7 +31,7 @@ class TreeQueryTranslator:
         Raises:
             ValueError: If the input cannot be parsed.
         """
-
+        self.cqptree_config.translator = language
         try: 
             translation = tree_translate(
                 query, 
