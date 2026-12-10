@@ -1,0 +1,1 @@
+from translator import QUERY_TRANSLATOR_FACTORY
