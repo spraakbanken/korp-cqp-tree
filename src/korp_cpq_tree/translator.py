@@ -1,3 +1,4 @@
+
 """Tree query translation plugin based on CQP/Tree 
 (https://github.com/Niklas-Deworetzki/cqp-tree).
 
@@ -22,7 +23,7 @@ class TreeQueryTranslator:
     languages =  frozenset(known_translators.keys())
     cqptree_config = default_configuration()
 
-    def _tree_translate_sync(self, language: str, query: str) -> str:
+    def _translate_sync(self, language: str, query: str) -> str:
         self.cqptree_config.translator = language
         try: 
             translation = tree_translate(
@@ -44,7 +45,7 @@ class TreeQueryTranslator:
             ValueError: If the input cannot be parsed.
         """
         return await anyio.to_thread.run_sync(
-            self._tree_translate_sync, language, query)
+            self._translate_sync, language, query)
 
 
 def create_translator(config: Mapping[str, Any]) -> TreeQueryTranslator:
