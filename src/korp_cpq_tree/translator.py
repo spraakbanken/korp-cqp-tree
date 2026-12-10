@@ -1,7 +1,7 @@
 """Tree query translation plugin based on CQP/Tree 
 (https://github.com/Niklas-Deworetzki/cqp-tree).
 
-Enable with PLUGINS=["plugins.tree_query_translation"].
+Enable with PLUGINS=["plugins.korp_cqp_tree"].
 """
 
 import re
